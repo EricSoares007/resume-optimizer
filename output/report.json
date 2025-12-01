@@ -1,0 +1,28 @@
+{
+    "resume_keywords": [
+        "linux",
+        "sql",
+        "seo",
+        "docker",
+        "python"
+    ],
+    "job_keywords": [
+        "etl",
+        "sql",
+        "docker",
+        "aws",
+        "python",
+        "power bi"
+    ],
+    "matched_keywords": [
+        "sql",
+        "python",
+        "docker"
+    ],
+    "missing_keywords": [
+        "etl",
+        "aws",
+        "power bi"
+    ],
+    "score": 50.0
+}
